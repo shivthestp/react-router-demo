@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Optional: Sets the background color for visibility */
+  background-color: #f0f0f0;
+
+  /* Centers ALL text and inline elements within the body */
+    text-align: center;
+}
+
+
+
+.container {
+    /* 1. Set a fixed or max width */
+    width: 80%; /* e.g., 80% of the viewport */
+    max-width: 1000px; /* Prevents it from getting too wide */
+    
+    /* 2. The centering magic: */
+    /* 0 sets top/bottom margin to 0 */
+    /* auto sets left/right margin to equal values, centering the block */
+    margin: 0 auto; 
+    
+    /* Optional: For visual clarity */
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+}
